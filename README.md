@@ -2,9 +2,11 @@
 
 Multbox 是一款本地桌面工具，用于管理小红书、抖音和视频号账号，整理素材与稿件，同步作品数据。内容准备完成后，由你在各平台官方页面确认发布。
 
-**发行状态**　从 v0.16.2 起只提供完整版。Windows x64 和 macOS 的完整安装包尚未正式上线。v0.16.1 是先前的 Windows 轻量版，无法自动切换到完整版。
+[下载 Windows x64 完整版](https://github.com/Even1997/Multbox-Releases/releases/latest/download/Multbox-Windows-x64-MultChrome.zip) · [版本说明和 SHA-256](https://github.com/Even1997/Multbox-Releases/releases/latest)
 
-## Windows 完整版安装说明
+当前版本随附自建 MultChrome。Mac 版将在内置 MultChrome 并验证通过后发布。
+
+## Windows 完整版
 
 1. 下载 `Multbox-Windows-x64-MultChrome.zip`。在 PowerShell 运行 `Get-FileHash .\Multbox-Windows-x64-MultChrome.zip -Algorithm SHA256`，与版本说明的摘要比对。
 2. 完整解压到可写目录，保留解压后的文件夹名和 `runtime` 目录，打开 `Multbox.exe`。请将素材和个人文件保存在程序目录外。
