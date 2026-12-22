@@ -5,11 +5,17 @@
 <p align="center">在一个窗口管理小红书、抖音和视频号。写一份稿，按平台改内容，按账号分发。</p>
 
 <p align="center">
-  <a href="https://github.com/Even1997/Multbox-Releases/releases/latest/download/Multbox-Windows-x64-MultChrome.zip"><strong>下载 Windows x64 完整版</strong></a>
+  <a href="https://github.com/Even1997/Multbox-Releases/releases/latest/download/Multbox-Setup-Windows-x64.exe"><strong>下载 Windows 安装版</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Even1997/Multbox-Releases/releases/latest/download/Multbox-Windows-x64-MultChrome.zip">便携版 ZIP</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/Even1997/Multbox-Releases/releases/latest">更新日志与校验值</a>
   &nbsp; · &nbsp;
   <a href="#加入群交流">加入群交流</a>
+</p>
+
+<p align="center">
+  <sub>Windows x64 · 0.16.5 · 两个版本均内置 MultChrome，支持自动更新</sub>
 </p>
 
 <p align="center">
@@ -21,13 +27,24 @@
   <sub>数据概览 · 本页截图均使用演示数据</sub>
 </p>
 
-## 第一次使用
+## 安装与更新
 
-1. **解压运行**　下载上方 ZIP，完整解压到可写目录，保留原文件夹名和 `runtime` 目录，双击 `Multbox.exe`。Windows 完整版内置 MultChrome。请把素材原件和个人文件放在程序目录外。
-2. **登录账号**　在「账号矩阵」点「添加账号」，选择平台，在右侧官方页面登录。各账号的登录资料相互隔离。同一平台有多个账号时，可以加备注、分组或置顶。
-3. **同步作品**　在账号详情点「同步作品」，后台会读取作品、封面和可用指标。进度见「账号与同步」。按 `Ctrl + K` 可以快速找到账号、发文、任务或作品。
+| 使用场景 | 怎么做 |
+| --- | --- |
+| 第一次使用 | [下载安装程序（127.5 MiB）](https://github.com/Even1997/Multbox-Releases/releases/download/v0.16.5/Multbox-Setup-Windows-x64.exe)，双击安装后从开始菜单打开。可选创建桌面快捷方式。 |
+| 想免安装运行 | [下载便携版（174.2 MiB）](https://github.com/Even1997/Multbox-Releases/releases/download/v0.16.5/Multbox-Windows-x64-MultChrome.zip)，完整解压到可写目录。保留原文件夹名和 `runtime` 目录，双击 `Multbox.exe`。 |
+| 已在用 0.16.2 至 0.16.4 公开完整版 | 在「设置 → 应用与更新」检查更新，下载后再点一次「重启更新」。原有便携版可继续使用，无需重装。 |
 
-> 已安装完整版？到「设置 → 应用与更新」检查更新。下载完成后，保存编辑、关闭账号浏览器，等同步和发布任务结束，再点「重启更新」。
+**从 0.16.5 起，更新默认在退出时安装。** Multbox 启动后会检查更新，持续运行时每 24 小时复查。新版下载完成后，保存编辑、关闭账号浏览器，等同步和上传任务结束，再正常退出。下次打开就是新版。
+
+- **收起到托盘不会安装。** 如果关窗口后 Multbox 仍在运行，请从托盘菜单退出。
+- 想立即更新或关闭自动更新，可到「设置 → 应用与更新」操作。
+- 当前公开版仅支持 Windows x64。Windows 安装程序和应用未做 Authenticode 签名，系统可能提示未知发布者。可先[核对文件校验值](#下载校验与第三方声明)。
+
+## 添加账号与同步作品
+
+1. **登录账号**　在「账号矩阵」点「添加账号」，选择平台，在右侧官方页面登录。各账号的登录资料相互隔离。同一平台有多个账号时，可以加备注、分组或置顶。
+2. **同步作品**　在账号详情点「同步作品」，后台会读取作品、封面和可用指标。进度见「账号与同步」。按 `Ctrl + K` 可以快速找到账号、发文、任务或作品。
 
 ## 一篇稿怎么发给多个账号
 
@@ -64,12 +81,12 @@
 ## 常用设置
 
 <details>
-<summary>旧版升级与账号兼容</summary>
+<summary>切换版本、卸载与账号兼容</summary>
 
-- 完整版可以在「设置 → 应用与更新」开启自动检查和下载。更新后安装路径不变，版本号以设置页为准。
-- 从 0.16.1 轻量版迁移时，请先保存编辑、备份工作区并退出旧程序。把完整版解压到新目录，更新快捷方式。使用 MCP 的客户端需重新复制配置并重连。
+- 从 0.16.1 轻量版迁移，或从便携版切换到安装版时，请先保存编辑、备份工作区并退出旧程序，再运行安装程序。程序路径变化后，请更新快捷方式和 MCP 客户端配置并重连。
+- 自动更新沿用原安装路径。请把素材原件和个人文件放在程序目录外。
+- 安装版可通过 Windows「已安装的应用」卸载。卸载会保留本机账号、登录资料、稿件和素材。
 - 已绑定系统 Chrome 的账号沿用原浏览器，请保留系统 Chrome。需要重新验证时，请登录原账号。启用 MultChrome 后，请使用 0.16 或更高版本打开工作区。
-- 当前公开版本仅提供 Windows x64 完整包。macOS 暂无可下载的正式版。
 
 </details>
 
@@ -97,13 +114,14 @@ QQ群 **1134592217**。在 Multbox 侧栏底部点「加入群交流」。如果
 
 ## 下载校验与第三方声明
 
-用 PowerShell 运行以下命令，将结果与对应版本发布说明中的 SHA-256 对照。
+在下载目录打开 PowerShell，按下载的文件选择一条命令。把结果与[对应版本发布说明](https://github.com/Even1997/Multbox-Releases/releases)中的 SHA-256 对照。
 
 ```powershell
+Get-FileHash .\Multbox-Setup-Windows-x64.exe -Algorithm SHA256
 Get-FileHash .\Multbox-Windows-x64-MultChrome.zip -Algorithm SHA256
 ```
 
-应用更新使用 Ed25519 签名的 `multbox-update.json`，客户端还会校验 ZIP 的 SHA-256。Windows 可执行文件未使用 Authenticode 签名。
+`multbox-update.json` 是应用读取的更新清单，无需手动下载。自动更新时，应用会验证清单的 Ed25519 签名，再核对 ZIP 的大小和 SHA-256。
 
 <details>
 <summary>更新签名公钥</summary>
